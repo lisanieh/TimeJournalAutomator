@@ -1,0 +1,65 @@
+/* style.css */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* 主容器：讓圖表與數據併排 */
+.main-container {
+    display: flex;
+    gap: 30px;
+    align-items: stretch;
+    justify-content: center;
+    max-width: 1000px;
+    width: 100%;
+}
+
+/* 共通卡片樣式 */
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+}
+
+.chart-container {
+    flex: 2; /* 佔據較多空間 */
+    max-width: 550px;
+}
+
+.stats-panel {
+    flex: 1; /* 佔據較少空間 */
+    min-width: 250px;
+}
+
+#stats-content {
+    flex-grow: 1; /* 佔滿剩餘空間 */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around; /* 讓 Life, Relax, Work 均勻分布 */
+    padding: 20px 0;
+}
+
+/* 統計數據條目樣式 */
+.stat-item {
+    margin: 15px 0;
+    font-size: 1.1rem;
+}
+
+.stat-label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
